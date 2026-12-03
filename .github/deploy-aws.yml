@@ -1,0 +1,26 @@
+name: Deploy portfolio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency: portfolio-production
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check public/app.js && node --check public/admin.js && python -m unittest discover -s tests
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE }}
+          aws-region: us-east-1
+      - name: Configure frontend
+        env:
+          CONFIG: ${{ vars.PORTFOLIO_CONFIG }}
+        run: |
+          python -c 'import json,os; d=json.loads(os.environ["CONFIG"]); open("public/config.js","w").write("window.CONFIG="+json.dumps(d)+";\n")'
+      - run: aws s3 sync public/ "s3://${{ vars.SITE_BUCKET }}/" --delete
+      - run: aws cloudfront create-invalidation --distribution-id "${{ vars.DISTRIBUTION_ID }}" --paths '/*'

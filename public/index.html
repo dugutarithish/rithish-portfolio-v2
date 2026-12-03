@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Rithish Kumar Duguta — DevOps and cloud engineering portfolio, AWS, Kubernetes and automation." name="description"/>
+  <meta content="Rithish | From Code to Cloud" property="og:title"/>
+  <meta content="https://rithish.co.in/assets/profile.webp" property="og:image"/>
+  <link href="https://rithish.co.in/" rel="canonical"/>
+  <title>
+   Rithish | From Code to Cloud
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="config.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <div aria-hidden="true" id="readingProgress">
+  </div>
+  <header>
+   <a class="brand" href="#home">
+    rithish
+    <span>
+     .co.in
+    </span>
+   </a>
+   <nav>
+    <a href="#about">
+     About
+    </a>
+    <a href="#projects">
+     Projects
+    </a>
+    <a href="#lab">
+     Lab
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+    <button aria-label="Toggle theme" id="theme">
+     ◐
+    </button>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div>
+     <div class="kicker">
+      <i>
+      </i>
+      OPEN TO WORK
+     </div>
+     <h1>
+      From Code
+      <br/>
+      to
+      <em>
+       Cloud.
+      </em>
+     </h1>
+     <h2 id="name">
+      Rithish Kumar Duguta
+     </h2>
+     <p id="role">
+      DevOps &amp; Cloud Engineer
+     </p>
+     <p id="intro">
+      Building automated cloud infrastructure, containerized deployments and reliable delivery workflows.
+     </p>
+     <div class="actions">
+      <a class="primary" href="#projects">
+       Explore my work ↗
+      </a>
+      <a class="button" download="" href="assets/resume.pdf">
+       Resume ↓
+      </a>
+     </div>
+     <div class="hero-meta">
+      <span>
+       01 / CLOUD ENGINEERING
+      </span>
+      <span>
+       02 / DEVOPS &amp; GITOPS
+      </span>
+      <span>
+       03 / OBSERVABILITY
+      </span>
+     </div>
+    </div>
+    <div class="visual">
+     <div class="window-bar">
+      <span>
+       ● ● ●
+      </span>
+      <span>
+       DEPLOYMENT / LIVE SIMULATION
+      </span>
+     </div>
+     <canvas aria-label="Animated simulated cloud deployment" id="scene">
+     </canvas>
+     <div class="scene-label">
+      <span id="stage">
+       Developer → Cloud
+      </span>
+      <button id="pause">
+       Pause animation
+      </button>
+     </div>
+    </div>
+   </section>
+   <div class="ticker">
+    AWS · KUBERNETES · DOCKER · TERRAFORM · GITHUB ACTIONS · ARGO CD · GRAFANA
+   </div>
+   <section class="about reveal" id="about">
+    <img alt="Professional portrait of Rithish" height="240" src="assets/profile.webp" width="360"/>
+    <div>
+     <div class="kicker">
+      01 / ABOUT
+     </div>
+     <h2>
+      The engineer behind the infrastructure.
+     </h2>
+     <p>
+      B.Tech in Artificial Intelligence and Data Science, JB Institute of Engineering and Technology, Hyderabad (2022–2026).
+     </p>
+     <p>
+      I build hands-on cloud projects using AWS, Kubernetes and Terraform, with a focus on automated delivery, observability and reliable systems.
+     </p>
+     <h3>
+      Technical toolkit
+     </h3>
+     <div class="tags" id="skills">
+     </div>
+    </div>
+   </section>
+   <section class="reveal" id="projects">
+    <div class="kicker">
+     02 / SELECTED WORK
+    </div>
+    <h2>
+     Engineering in action.
+    </h2>
+    <p>
+     Five hands-on projects spanning cloud infrastructure, delivery automation and machine learning.
+    </p>
+    <div class="actions">
+     <input aria-label="Search projects" id="search" placeholder="Search projects"/>
+     <select aria-label="Project category" id="filter">
+      <option>
+       All
+      </option>
+      <option>
+       DevOps
+      </option>
+      <option>
+       Kubernetes
+      </option>
+      <option>
+       AI &amp; Cloud
+      </option>
+      <option>
+       CI/CD
+      </option>
+      <option>
+       MLOps
+      </option>
+     </select>
+    </div>
+    <div class="grid" id="projectsGrid">
+    </div>
+   </section>
+   <section class="reveal" id="lab">
+    <div class="kicker">
+     03 / DEVOPS PLAYGROUND · SIMULATION
+    </div>
+    <h2>
+     Explore the deployment lifecycle.
+    </h2>
+    <p>
+     Explore a safe, browser-based simulation. No real cloud resources are created.
+    </p>
+    <div class="grid">
+     <article>
+      <h3>
+       Linux terminal
+      </h3>
+      <pre aria-live="polite" id="terminal">Type help to explore.</pre>
+      <form id="terminalForm">
+       <label for="command">
+        $
+       </label>
+       <input autocomplete="off" id="command" placeholder="help"/>
+       <button>
+        Run
+       </button>
+      </form>
+     </article>
+     <article>
+      <h3>
+       CI/CD pipeline
+      </h3>
+      <div class="tags" id="pipeline">
+      </div>
+      <button id="deploy">
+       Run deployment
+      </button>
+      <p aria-live="polite" id="deployLog">
+       Ready
+      </p>
+      <h3>
+       Kubernetes monitoring
+      </h3>
+      <canvas aria-label="Simulated CPU utilization chart" height="120" id="metrics" width="500">
+      </canvas>
+      <p id="pods">
+       Demo pods: 3 running · CPU: simulated
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="reveal">
+    <div class="kicker">
+     04 / GITHUB
+    </div>
+    <h2>
+     Recent public repositories
+    </h2>
+    <div id="githubActivity">
+     Loading public GitHub activity…
+    </div>
+   </section>
+   <section class="reveal" style="display: none;">
+    <div class="kicker">
+     05 / NOTES &amp; ACHIEVEMENTS
+    </div>
+    <h2>
+     Learning journal
+    </h2>
+    <div id="notes">
+    </div>
+    <div id="certs">
+    </div>
+   </section>
+   <section class="philosophy reveal">
+    <div class="kicker">
+     MY PHILOSOPHY
+    </div>
+    <div aria-hidden="true" class="quote-icon">
+     “
+    </div>
+    <blockquote>
+     Reality doesn't change through dreams alone. It changes through determination, knowledge, and action.
+    </blockquote>
+    <div class="quote-line">
+    </div>
+    <p>
+     Determination · Knowledge · Action
+    </p>
+   </section>
+   <section class="reveal" id="contact">
+    <div class="kicker">
+     05 / CONTACT
+    </div>
+    <h2>
+     Let's build something reliable.
+    </h2>
+    <p class="contact-lead">
+     Interested in working together? Let’s connect.
+    </p>
+    <p>
+     Hyderabad, India · Open to junior DevOps, Cloud and SRE opportunities.
+    </p>
+    <div class="actions">
+     <a class="primary" href="mailto:dugutarithishkumar@gmail.com" id="email">
+      Email me ↗
+     </a>
+     <a href="https://www.linkedin.com/in/rithish-duguta/">
+      LinkedIn ↗
+     </a>
+     <a href="https://github.com/dugutarithish">
+      GitHub ↗
+     </a>
+     <a download="" href="assets/cv.pdf">
+      CV PDF ↓
+     </a>
+     <a download="" href="assets/resume.docx">
+      Resume DOCX ↓
+     </a>
+     <a download="" href="assets/cv.docx">
+      CV DOCX ↓
+     </a>
+    </div>
+    <form id="contactForm">
+     <input aria-label="Your name" maxlength="100" name="name" placeholder="Your name" required=""/>
+     <input aria-label="Your email" name="email" placeholder="Your email" required="" type="email"/>
+     <textarea aria-label="Your message" maxlength="2000" name="message" placeholder="Your message" required=""></textarea>
+     <button>
+      Compose email
+     </button>
+    </form>
+   </section>
+  </main>
+  <footer>
+   © 2026 Rithish Kumar Duguta ·
+   <a href="admin.html">
+    Admin
+   </a>
+  </footer>
+  <dialog id="case">
+   <button id="closeCase">
+    Close ×
+   </button>
+   <div id="caseBody">
+   </div>
+  </dialog>
+ </body>
+</html>
