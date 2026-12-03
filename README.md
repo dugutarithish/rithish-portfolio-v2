@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rithish | From Code to Cloud
 
 Static, dependency-free portfolio with a Canvas projected-3D animated pipeline, theme switch, five case studies, simulated terminal and deployment/monitoring, public GitHub API activity and a Cognito-protected JSON content editor. The static implementation deliberately avoids a Node build and third-party animation libraries. The contact form opens an email client; it does not send email from AWS. No analytics tracking is enabled. Photo/document replacement is via source files and CI, not the admin editor. Blog and certification sections start empty. No live cloud resources are operated by the playground.
@@ -38,3 +39,6 @@ Prerequisites: AWS CLI v2, Terraform >=1.6, AWS credentials with provisioning pe
 
 ## V2 visual refresh
 The public frontend now includes grouped skills, scroll reveals, active navigation, reading progress, a personal philosophy section, and refined responsive cards. Notes and certifications remain hidden. The original AWS infrastructure and admin implementation are unchanged. Local preview: `python3 -m http.server 8000 --directory public` from the project root.
+=======
+# rithish-portfolio-v2
+>>>>>>> 41cc323f0daf4237f08282b175399bb1e49c6360
